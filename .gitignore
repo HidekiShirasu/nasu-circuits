@@ -1,0 +1,40 @@
+# ==========================================
+# Python / venv
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ==========================================
+# simulation output files (ngspice / LTspice)
+# ==========================================
+*.raw
+*.log
+*.op.raw
+*.fft
+*.net
+*.cir
+*.out
+*.err
+*.tmp
+
+# LTspice tempolary files
+*.db
+*.plt.bak
+
+# ==========================================
+# local environment, editor settings
+# ==========================================
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
